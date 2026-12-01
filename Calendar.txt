@@ -11,3 +11,4 @@ Calendar =
         "WeekType", IF(WEEKDAY([Date])=1 || WEEKDAY([Date]) = 7 , "Weekend", "Weekday")
     )
 
+
