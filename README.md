@@ -97,3 +97,4 @@ The dashboard employs a well-structured relational data model connecting all tab
 2. Open the file in Power BI Desktop.
 3. Explore the dashboard for insights on property management.
 
+
